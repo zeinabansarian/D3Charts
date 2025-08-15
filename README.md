@@ -46,8 +46,3 @@ Lines are animated by default using `stroke-dasharray` and D3 transitions.
 ### Customization
 Colors, line width, and margins can be adjusted easily.
 
----
-
-## 📝 License
-
-MIT
